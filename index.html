@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>PV System Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- REGISTER -->
+
+<div class="auth" id="registerPage">
+
+<h2>Create Account</h2>
+
+<input id="regUser" placeholder="Username">
+
+<input id="regPass" type="password" placeholder="Password">
+
+<button onclick="createAccount()">
+Create Account
+</button>
+
+
+<p>
+Already have account?
+<a onclick="showLogin()">Login</a>
+</p>
+
+<p id="regMsg"></p>
+
+</div>
+
+
+
+
+
+<!-- LOGIN -->
+
+<div class="auth" id="loginPage">
+
+<h2>Login</h2>
+
+<input id="loginUser" placeholder="Username">
+
+<input id="loginPass" type="password" placeholder="Password">
+
+
+<button onclick="checkLogin()">
+Login
+</button>
+
+
+<p>
+No account?
+<a onclick="showRegister()">Register</a>
+</p>
+
+
+<p id="loginMsg"></p>
+
+</div>
+
+
+
+
+
+
+
+<!-- DASHBOARD -->
+
+
+<div id="dashboard">
+
+
+<div class="header">
+
+PV SYSTEM DASHBOARD
+
+<button onclick="logout()">
+Logout
+</button>
+
+</div>
+
+
+
+
+
+<div class="grid">
+
+
+<div class="card">
+
+
+<h2>PV Configuration</h2>
+
+
+<label>Load Input (kW)</label>
+
+<input id="loadInput">
+
+
+
+<label>PV Size (kW)</label>
+
+<input id="pvInput">
+
+
+
+<select id="systemType">
+
+<option>On Grid</option>
+
+<option>Off Grid</option>
+
+<option>Hybrid</option>
+
+</select>
+
+
+
+<button onclick="simulate()">
+Run Simulation
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>Energy Monitoring</h2>
+
+
+<div class="box">
+
+Power
+
+<h1 id="power">
+0 kW
+</h1>
+
+</div>
+
+
+
+<div class="box">
+
+Current
+
+<h1 id="current">
+0 A
+</h1>
+
+</div>
+
+
+
+<div class="box">
+
+Status
+
+<h1 id="status">
+OFF
+</h1>
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="card">
+
+<h2>PV Comparison</h2>
+
+
+<div class="compare">
+
+
+<div class="box">
+
+ON GRID
+
+<h2>85%</h2>
+
+</div>
+
+
+
+<div class="box">
+
+OFF GRID
+
+<h2>78%</h2>
+
+</div>
+
+
+
+<div class="box">
+
+HYBRID
+
+<h2>92%</h2>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+<h2>Statistics</h2>
+
+
+<p id="stats">
+Waiting Simulation...
+</p>
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
